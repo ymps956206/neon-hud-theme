@@ -1,0 +1,5 @@
+{
+  "name": "neon-hud-theme",
+  "owner": { "name": "ymps956206" },
+  "plugins": [{ "name": "neon-hud", "source": "./" }]
+}
